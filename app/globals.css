@@ -129,7 +129,7 @@ h2{letter-spacing:-.035em}
 @media(max-width:900px){.ticker-inner{justify-content:center}.ticker-item:first-child{padding-left:12px}.ticker-item:last-child{padding-right:12px}}
 @media(max-width:640px){.ticker div.ticker-inner{min-height:0;padding:10px 12px!important;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0!important}.ticker-item{display:flex;align-items:center;min-height:32px;padding:4px 8px!important;font-size:8px!important;white-space:normal}.ticker-item+.ticker-item{border-left:0}.ticker-item:nth-child(even){border-left:1px solid #2b677e}.ticker-item:nth-child(n+3){border-top:1px solid #2b677e}.certificate-mark-wide{width:92px}}
 
-/* Higgs visual identity in the experience timeline. */
+/* Company logos in the experience timeline. */
 .experience-company{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:24px 0 15px}.experience-company h3{margin:0}.experience-company-logo{position:relative;flex:none;width:190px;height:82px;overflow:hidden;border:1px solid #77b6c7;background:linear-gradient(145deg,#19364a,#102438);box-shadow:0 0 0 4px #102236,0 0 0 5px #345e72,0 10px 20px #030d1855}.experience-company-logo:after{content:"";position:absolute;inset:6px;border:1px solid #a2e4ed38;pointer-events:none}.experience-company-logo img{object-fit:cover;object-position:center;transform:scale(1.25);filter:contrast(1.25);mix-blend-mode:screen}
 @media(max-width:640px){.experience-company{gap:10px}.experience-company-logo{width:154px;height:68px}}
 
@@ -151,3 +151,7 @@ h2{letter-spacing:-.035em}
 @media(min-width:1121px){.site-header{gap:20px}.desktop-nav{gap:clamp(12px,1.7vw,28px)}.header-contact{min-width:150px}}
 @media(max-width:1120px){.desktop-nav,.header-contact,.language-switcher-header{display:none}.site-header{justify-content:space-between}.mobile-nav{display:block;position:relative}.mobile-nav summary{display:flex;align-items:center;gap:9px;padding:10px 12px;border:2px solid #619ba9;background:#14283a;color:#e8f8f8;list-style:none;cursor:pointer;font-family:Pixelify;font-size:20px}.mobile-nav summary::-webkit-details-marker{display:none}.mobile-nav nav{position:absolute;right:0;top:46px;display:grid;min-width:235px;background:#14283a;color:#eaf8f8;border:2px solid #619ba9;box-shadow:6px 6px 0 #295768}.mobile-nav nav a{padding:14px 16px;border-bottom:1px solid #3e6977;font-size:12px;font-weight:700}}
 @media(max-width:640px){.language-switcher button{width:46px;height:38px}.mobile-nav summary{font-size:18px}.mobile-nav nav{top:43px}}
+.experience-company-logo-tria{background:#faf8f5}.experience-company-logo-tria:after{border-color:#17264a22}.experience-company-logo-tria img{object-fit:contain;padding:8px 0;transform:none;filter:none;mix-blend-mode:normal}
+@media(max-width:640px){.metric{flex-wrap:wrap;gap:8px 18px}.metric strong{font-size:30px}}
+.experience-points{max-width:660px;margin:18px 0 0;padding:0;list-style:none;display:grid;gap:12px}.experience-points li{position:relative;padding-left:20px;color:#b4c0cc;font-size:14px;line-height:1.7}.experience-points li:before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;background:var(--electric)}.experience-points strong{color:#e3f4f8}
+.tool-icon img[src$="pgvector.png"]{mix-blend-mode:multiply;object-fit:contain}
