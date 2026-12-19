@@ -5,7 +5,7 @@ import { useEffect, useSyncExternalStore } from "react";
 import { copy, isLocale, languages, type Locale } from "./content";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
-const linkedin = "https://www.linkedin.com/in/ghabriel-calado-7132a33b6/";
+const linkedin = "https://www.linkedin.com/in/ghabrielcalado/";
 const navIds = ["#projetos", "#experiencia", "#ferramentas", "#certificados", "#contato"];
 
 const projects = [
@@ -16,7 +16,7 @@ const projects = [
 
 const tools = [
   ["Python", "python.svg"], ["FastAPI", "fastapi.svg"], ["Flask", "flask.svg"],
-  ["PostgreSQL", "postgresql.svg"], ["Supabase", "supabase.svg"],
+  ["PostgreSQL", "postgresql.svg"], ["pgvector", "pgvector.png"], ["Supabase", "supabase.svg"],
   ["LangGraph", "langgraph.svg"], ["LangChain", "langchain.svg"],
   ["Hugging Face", "huggingface.svg"], ["PyTorch", "pytorch.svg"],
   ["Scikit-learn", "scikitlearn.svg"], ["Pandas", "pandas.svg"],
@@ -33,8 +33,8 @@ const certificates = [
   ["Introduction to Agent Skills", "Anthropic", "https://verify.skilljar.com/c/tuazrg77bgop"],
   ["Claude Code 101", "Anthropic", "https://verify.skilljar.com/c/dav8a3ppc2x3"],
   ["Claude 101", "Anthropic", "https://verify.skilljar.com/c/em6uo986ev7z"],
-  ["Python", "Santander Open Academy", "https://www.linkedin.com/in/ghabriel-calado-7132a33b6/details/certifications/"],
-  ["English Course", "Wizard by Pearson", "https://www.linkedin.com/in/ghabriel-calado-7132a33b6/details/certifications/"],
+  ["Python", "Santander Open Academy", "https://www.linkedin.com/in/ghabrielcalado/details/certifications/"],
+  ["English Course", "Wizard by Pearson", "https://www.linkedin.com/in/ghabrielcalado/details/certifications/"],
 ];
 
 const issuerIcons: Record<string, string> = {
@@ -125,7 +125,7 @@ export default function Home() {
       return <a key={project.id} className={"project-card project-" + project.tone} href={project.href} target="_blank" rel="noopener noreferrer" aria-label={`${t.projects.open} ${project.title} ${t.projects.github}`}><div className="project-card-top"><span>{project.id} / {translated.kind}</span><span className="round-arrow"><Arrow /></span></div><div className="project-art"><span>{project.symbol}</span><span className="project-art-detail">{translated.flow}</span></div><div className="project-card-body"><h3>{project.title}</h3><p className="project-summary">{translated.summary}</p><p className="project-detail">{translated.detail}</p><div className="project-tags">{project.stack.map(tag => <span key={tag}>{tag}</span>)}</div></div></a>;
     })}</div><a className="text-link" href="https://github.com/ghcalado?tab=repositories" target="_blank" rel="noopener noreferrer">{t.projects.all} <Arrow /></a></section>
 
-    <section className="experience" id="experiencia"><div className="shell experience-grid"><div className="experience-lead"><p className="section-label">{t.experience.label}</p><h2>{t.experience.title[0]}<br />{t.experience.title[1]}</h2><p>{t.experience.intro}</p><div className="experience-avatar"><Image src={basePath + "/avatar-ghabriel-humano.png"} alt="" width={128} height={128} /><span>{t.experience.developing[0]}<br />{t.experience.developing[1]}</span></div></div><div className="experience-list"><article><div className="experience-meta"><span>{t.experience.current}</span><span>EDTECH · MACEIÓ</span></div><div className="experience-company"><h3>Higgs AI</h3><div className="experience-company-logo"><Image src={basePath + "/higgs-logo.png"} alt={t.experience.higgsAlt} fill sizes="(max-width: 640px) 154px, 190px" /></div></div><p className="role">{t.experience.higgsRole}</p><p>{t.experience.higgsText}</p><div className="metric"><strong>67–72%</strong><span>{t.experience.metric}</span></div></article><article><div className="experience-meta"><span>{t.experience.clientDate}</span><span>{t.experience.client}</span></div><div className="experience-company"><h3>RS Pet</h3><div className="experience-company-logo experience-company-logo-rspet" aria-label={t.experience.rsAlt}><span className="rs-pet-emblem"><Image src={basePath + "/rs-pet-logo.png"} alt="" fill sizes="60px" /></span><span className="rs-pet-wordmark"><strong>RS PET</strong><small>{t.experience.rsTagline}</small></span></div></div><p className="role">{t.experience.rsRole}</p><p>{t.experience.rsText}</p></article></div></div></section>
+    <section className="experience" id="experiencia"><div className="shell experience-grid"><div className="experience-lead"><p className="section-label">{t.experience.label}</p><h2>{t.experience.title[0]}<br />{t.experience.title[1]}</h2><p>{t.experience.intro}</p><div className="experience-avatar"><Image src={basePath + "/avatar-ghabriel-humano.png"} alt="" width={128} height={128} /><span>{t.experience.developing[0]}<br />{t.experience.developing[1]}</span></div></div><div className="experience-list"><article><div className="experience-meta"><span>{t.experience.current}</span><span>{t.experience.triaMeta}</span></div><div className="experience-company"><h3>TrIA</h3><div className="experience-company-logo experience-company-logo-tria"><Image src={basePath + "/tria-logo.png"} alt={t.experience.triaAlt} fill sizes="(max-width: 640px) 154px, 190px" /></div></div><p className="role">{t.experience.triaRole}</p><p>{t.experience.triaText}</p><ul className="experience-points">{t.experience.triaPoints.map(point => <li key={point.title}><strong>{point.title}:</strong> {point.text}</li>)}</ul><div className="metric"><strong>{t.experience.metricValue}</strong><span>{t.experience.metric}</span></div></article><article><div className="experience-meta"><span>{t.experience.clientDate}</span><span>{t.experience.client}</span></div><div className="experience-company"><h3>RS Pet</h3><div className="experience-company-logo experience-company-logo-rspet" aria-label={t.experience.rsAlt}><span className="rs-pet-emblem"><Image src={basePath + "/rs-pet-logo.png"} alt="" fill sizes="60px" /></span><span className="rs-pet-wordmark"><strong>RS PET</strong><small>{t.experience.rsTagline}</small></span></div></div><p className="role">{t.experience.rsRole}</p><p>{t.experience.rsText}</p></article></div></div></section>
 
     <section className="section shell tools-section" id="ferramentas"><div className="section-head"><div><p className="section-label">{t.tools.label}</p><h2>{t.tools.title[0]}<br /><em>{t.tools.title[1]}</em></h2></div><p>{t.tools.intro}</p></div><div className="tool-grid">{tools.map(([name, icon], index) => <div className="tool-tile" key={name}><span className="tool-index">{String(index + 1).padStart(2, "0")}</span><div className="tool-icon"><Image src={basePath + "/icons/" + icon} alt={`${t.tools.icon} ${name}`} width={40} height={40} unoptimized /></div><div><strong>{name}</strong><span>{t.tools.categories[index]}</span></div></div>)}</div><div className="additional-tools">{t.tools.groups.map(group => <div key={group.name}><h3>{group.name}</h3><div>{group.items.map(item => <span key={item}>{item}</span>)}</div></div>)}</div></section>
 
